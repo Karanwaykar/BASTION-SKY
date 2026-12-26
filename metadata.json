@@ -1,0 +1,6 @@
+{
+  "name": "Bastion Sky",
+  "description": "Strategic 3D air base defense game with 2D tactical command vision, layered radar and missile intercept systems, realistic ballistic and explosion physics, and dynamic orchestral war music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
